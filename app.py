@@ -6,6 +6,6 @@ def calculadora():
 	b = int(input("Ingresa otro número"))
 	print("Resultado:", a + b)
 
-if_name_ == "m_main_":
+if __name__ == "__main__":
 	saludo()
 	calculadora()
