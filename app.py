@@ -1,5 +1,5 @@
 def saludo():
 	print("Bienvenido al programa")
 
-if_name_ == "m_main_":
+if __name__ == "__main__":
 	saludo()
